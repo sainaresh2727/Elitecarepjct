@@ -1,0 +1,1023 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+
+/* ROOT ELEMENT FOR LINEAR GRAIDIENT */
+:root{
+    --linearbg1:#0ea5c6;
+    --linearbg2:#42c2e0;
+    --linearbg3:#7ed3e6;
+    --textcolor:#228bf5;
+}
+
+/* ==========USERS NAVBAR CSS STARTS =========*/
+.navbargp{
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    z-index: 100;
+}
+#usernavbarcf{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1320px;
+    margin: 0px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: solid 1px rgba(0, 0, 0, 0.08);
+    background-color: white;
+}
+
+#brandimgparent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#brandimgparent img{
+  margin: auto 0px;
+  height: 85px;
+  object-fit: contain;
+  width: auto;
+}
+#navlinksparent{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style-type: none;
+    margin: auto 0px;
+    justify-content: flex-start;
+    padding-left: 0px;
+}
+.navlinks{
+    font-size: 15px;
+    text-decoration: none;
+    color: var(--textcolor);
+    position: relative;
+    transition: 1s;
+}
+.navlinks:hover{
+    color: var(--textcolor);
+}
+.navlinks::before{
+    content: "";
+    position: absolute;
+    width: 0px;
+    bottom: -5px;
+    background-color: #328ae2;
+    height: 2px;
+    transition: 1s;
+}
+.navlinks:hover::before{
+    width: 100%;
+}
+#registerbtn{
+    border: none;
+    padding: 8px 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto 0px;
+    background: linear-gradient(
+    135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+    color: white;
+    gap: 4px;
+    font-size: small;
+}
+#loginiduser{
+    border: none;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background-color: orangered;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: small;
+    color: white;
+}
+
+/* SMALL SCREENS NAVBAR CSS STARTS */
+#smnavbarparent{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    z-index: 100;
+    background-color: white;
+}
+#brandimgsmparent img{
+    margin: auto 0px;
+    height:75px;
+}
+#baricon{
+    color: var(--textcolor);
+    font-size: 22px;
+    margin: auto 0px;
+}
+#offcanvasnavbar{
+    width: 50% !important;
+}
+.smnavlinksparent{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.navlinkssm{
+    font-size: small;
+    text-decoration: none;
+    color: var(--textcolor);
+}
+#appoinmentbtnsm{
+    background: linear-gradient(
+    135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+    border: none;
+    padding: 6px 12px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 12px;
+    font-size: smaller;
+    white-space: nowrap;
+}
+#loginbtnsm{
+    border: none;
+    background-color: orangered;
+    color: white;
+    padding: 6px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border-radius: 12px;
+    font-size: smaller;
+}
+
+#emergencycf{
+    background-color: red;
+}
+#emergencycontainer{
+    display: flex;
+    align-items: center;
+}
+#emergencymarquee {
+  overflow: hidden;
+  background-color: #ff0000;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.marquee-content {
+  display: inline-block;
+  padding-left: 100%; 
+  animation: simple-scroll 30s linear infinite;
+}
+
+.marquee-content p {
+  font-weight: bold;
+  margin: auto 0px;
+  display: inline-block;
+  margin-right: 50px; 
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+@keyframes simple-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+/* ==========USERS NAVBAR CSS ENDS   =========*/
+/* USER BG CONTENT CSS STARTS */
+#bgherocf{
+border-bottom-left-radius:  140px;
+border-bottom-right-radius: 140px;
+}
+.swipercontentgp{
+border-bottom-left-radius:  140px;border-bottom-right-radius: 140px; 
+}
+@media (max-width:768px) {
+ #bgherocf{
+border-bottom-left-radius:  70px;
+border-bottom-right-radius: 70px;
+}
+.swipercontentgp{
+border-bottom-left-radius:  70px;border-bottom-right-radius: 70px; 
+}   
+}
+.bgcontent{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    background-color: transparent;
+    padding: 20px;
+    position: relative;
+    top: 20px;
+}
+.bgcontentbtns{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.bgcontent p{
+    text-align: justify;
+    width: 550px;
+}
+@media (max-width:768px) {
+.bgcontent h1{
+    line-height: 40px;
+}
+.bgcontent p{
+    text-align: justify;
+    width: 320px;
+}
+.bgcontent{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    background-color: transparent;
+    padding: 20px;
+    position: relative;
+    top: -50px;
+}
+}
+.appoinmentbtnbg{
+    background: linear-gradient(
+    135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 10px;
+    white-space: nowrap;  
+    font-size: small;
+}
+.emergencyhelpbtn{
+    padding: 8px 15px;
+    border: none;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border-radius: 10px;
+    color: white;
+    font-size: small;
+}
+/* USER BG CONTENT CSS ENDS */
+
+/* FIND YOUR DOCTOR CSS STARTS */
+.headings{
+    margin: 0px auto;
+    font-size: 22px;
+    color: var(--textcolor);
+}
+#finddoctorcontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 140px;
+}
+
+.hexagon{
+  height: 200px;
+  width:  190px;
+  clip-path: polygon(50% 0%, 
+    100% 25%, 
+    100% 75%, 
+    50% 100%, 
+    0% 75%, 
+    0% 25%);
+  background: linear-gradient(
+  135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  gap: 4px;
+  padding: 15px;
+  flex-grow: 1;
+  transition: 1s;
+}
+.hexagon:hover{
+    transform: scale(1.1);
+}
+.hexagon h6{
+    margin-bottom: 0px;
+}
+.hexagon p{
+    margin-bottom: 0px;
+    text-align: center;
+    font-size: smaller;
+}
+.hexagon span{
+    font-size: 35px;
+}
+.hrline{
+    margin: 0px auto;
+    width:80px;
+    height: 2px;
+    background-color:#228bf5;
+    border-radius: 50%;
+}
+#finddoctorlist{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+ 
+}
+.searchparent{
+    margin: auto 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.searchparent h1{
+    margin: auto 0px;
+}
+#findypudocheadingsec2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#findypudocheadingsec2 h1{
+    color: var(--textcolor);
+    font-size: 22px;
+    margin: auto 0px;
+}
+.view{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--textcolor);
+}
+.viewlink{
+    text-decoration: none;
+    margin: auto 0px;
+    font-size: 18px;
+}
+@media (max-width:768px) {
+   #finddoctorlist{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.headings{
+    font-size: 16px;
+    color: var(--textcolor);
+}
+.hrline{
+    margin: 0px auto;
+    width:60px;
+    height: 2px;
+    background-color:#228bf5;
+    border-radius: 50%;
+    margin-top: 4px;
+}
+#findypudocheadingsec2 h1{
+    color: var(--textcolor);
+    font-size: 12px;
+    margin: auto 0px;
+}
+.view{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    color: var(--textcolor);
+}
+.viewlink{
+    
+    margin: auto 0px;
+    font-size: 12px;
+}
+}
+/* FIND YOUR DOCTOR CSS ENDS */
+
+/* SPECIAL PACKAGES CSS STARTS */
+#packagecard{
+   border: solid 1px transparent;
+   border-radius: 20px;
+   transition: 1s;
+   box-shadow: 0 1px 10px rgba(58, 55, 55, 0.12),0 1px 10px rgba(63, 60, 60, 0.08);
+    background-color: transparent;
+    width: 345px;
+}
+#packagecard:hover{
+    border: solid 1px #42c2e0;
+    transform: translateY(-12px);
+}
+.packagename{
+    border-top-left-radius: 20px !important;
+    border-top-right-radius: 20px !important;
+  
+}
+.packagename h6{
+    font-size: small;
+}
+#packagecardbody h6{
+    font-size: small;
+    font-weight: light;
+    line-height: 20px;
+    text-align: justify;
+}
+#features p{
+   gap: 10px;
+    text-align: left;
+    font-size: small;
+}
+.arrowpackages{
+    font-size: 16px;
+    color: var(--textcolor);
+}
+
+#booknowpackages{
+background: linear-gradient(
+    135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 10px;
+    white-space: nowrap;  
+    font-size: small;   
+    margin: 0px auto;
+}
+/* SPECIAL PACKAGES CSS ENDS */
+
+/* FACILITIES CSS STARTS */
+#facilitiescard{
+    position: relative;
+    transition: 1s;
+    height: 200px;
+    width: 350px;
+    border-radius:12px;
+}
+@media (max-width:768px) {
+#facilitiescard{
+    position: relative;
+    transition: 1s;
+    height: 200px;
+    width: 100%;
+    border-radius:12px;
+}  
+}
+#facilitiescard:hover{
+    transform: translateY(-10px);
+}
+#facilitiescard img{
+    height: 100%;
+    border-radius: 12px;
+}
+.overlay{
+  display: none;
+  position: absolute;
+  inset: 0; 
+  top: 0px;
+  background: rgba(19, 18, 18, 0.8);
+  transition: 1s;
+  border-radius: 12px;
+}
+#facilitiescard:hover .overlay{
+    display: block;
+}
+.facilitiescontent{
+    display: none;
+    position: absolute;
+    font-size: smaller;
+    top: 20%;
+    color: white;
+    padding: 10px;
+    transition: 1s;
+}
+#facilitiescard:hover .facilitiescontent{
+display: block;
+}
+.facilitytitle{
+    position: absolute;
+    bottom: 3px;
+    left: 10px;
+   background: linear-gradient(
+  135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+    color: white;
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-size: small;
+}
+/* FACILITIES CSS ENDS */
+/* ABOUT US CSS STARTS */
+#aboutusimage{
+    border: solid 1px transparent;
+    border-radius: 15px;
+    box-shadow: 0 1px 10px rgba(58, 55, 55, 0.12),0 1px 10px rgba(63, 60, 60, 0.12);
+    width: 430px;
+}
+#imgparentdoc{
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    padding-top:    15px;
+    padding-bottom: 15px;
+}
+#imgparentdoc img{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px !important;
+}
+.aboutheading h3{
+    font-weight: 380;
+    margin-bottom: 0px;
+    letter-spacing: 2px;
+}
+.spantext{
+  font-weight:500;
+}
+.hrline2{
+    height: 1px;
+    background-color: var(--textcolor);
+    width: 55%;
+}
+#aboutcontentparent{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    justify-content: center;
+
+    height: 100%;
+}
+#aboutcont1{
+    width: 500px;
+}
+#aboutcont1 p{
+    text-align: justify;
+}
+@media (max-width:768px) {
+#aboutcont1{
+    width: 100%;
+}    
+}
+#foundationrow{
+    width: 950px;
+}
+@media (max-width:768px) {
+  #foundationrow{
+    width: 100%;
+}  
+}
+#foundationcard{
+    box-shadow: 0 1px 10px rgba(58, 55, 55, 0.12),0 1px 10px rgba(63, 60, 60, 0.12);
+    width: 260px;
+    border-radius: 15px;
+    background-color: transparent;
+    transition: 1s;
+    border: none;
+}
+#foundationcard:hover{
+    transform: translateY(-10px);
+}
+#foundationcardbody{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+#foundationcardbody span{
+    font-size: 40px;
+    color: var(--textcolor);
+}
+#foundationcardbody h6{
+    color: var(--textcolor);
+    margin-bottom: 0px;
+}
+#foundationcardbody p{
+    text-align: center;
+    font-size: 15px;
+}
+/* ABOUT US CSS ENDS */
+/* SERVICES CSS STARTS */
+#servicescard{
+    border: none;
+    box-shadow: 0 1px 10px rgba(99, 98, 98, 0.12),0 1px 10px rgba(59, 58, 58, 0.12);
+    border-radius: 15px;
+    transition: 1s;    
+}
+#servicescard:hover{
+    transform: scale(1.1);
+}
+#servicescard p{
+    text-align: center;
+    font-size: small;
+}
+.iconservicesparent{
+    margin: 0px auto;
+    height: 60px;
+    width:  60px;
+    border-radius: 50%;
+    border: solid 1px transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9f0f7;
+}
+.iconservices{
+    color: var(--textcolor);
+    font-size: 22px;
+}
+#servicescardbody{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* SERVICES CSS ENDS */
+/* PRINCIPLE CSS STARTS */
+#principlecard{
+    border: solid 1px white;
+    box-shadow: 0 1px 10px rgba(99, 98, 98, 0.12),0 1px 10px rgba(59, 58, 58, 0.12);
+    border-radius: 12px;
+    transition: 1s;
+}
+#principlecard:hover{
+    transform: scale(1.1);
+}
+.principleiconparent{
+    height: 60px;
+    width:  60px;
+    border: solid 1px white;
+    border-radius: 50%;
+    margin: 0px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9f0f7;
+}
+.principleicon{
+    color: var(--textcolor);
+    font-size: 28px;
+}
+#princpilecardbody{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color:black;
+}
+#princpilecardbody h6{
+    margin-bottom: 0px;
+}
+#princpilecardbody p{
+    font-size: smaller;
+}
+/* PRINCIPLE CSS ENDS */
+/* CUSTOMER REVIEW  CSS STARTS */
+/* .swiperreview{
+    overflow: visible !important;
+} */
+#reviewcard{
+    background: linear-gradient(
+      145deg,
+      rgba(255,255,255,0.85),
+      rgba(230,245,255,0.75)
+  );
+    height: 200px;
+    border: solid 1px transparent;
+    border-radius: 16px;
+    /* box-shadow: 0 8px 20px rgba(0,0,0,0.08),
+    0 0 30px rgba(14,165,198,0.15); */
+    position: relative;
+}
+#reviewcardbody{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+}
+#reviewcardbody h6{
+    font-size: 15px;
+}
+#reviewcardbody p{
+    margin-bottom: 0px;
+    font-size: small;
+}
+#cnameparent{
+display: flex;
+align-items: center;
+gap: 12px;
+}
+#cnameparent h6{
+    margin: auto 0px;
+}
+#cardimagereview{
+    height: 55px;
+    width:  55px;
+    border-radius: 50%;
+}
+#cardimagereview img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.quationparent{
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 25px;
+    width:  25px;
+    border-radius: 50%;
+    background-color: #e9f0f7;
+    z-index: 100;
+    padding: 20px;
+}
+.quationicon{
+    font-size: 15px;
+}
+@media (max-width:768px) {
+   #reviewcf{
+    min-height: 20vh;
+   } 
+}
+/* CUSTOMER REVIEW  CSS ENDS */
+/* CATEGORY DOCTOR CSS STARTS */
+#categoryleft{
+    background-color: white;
+    border-radius: 14px;
+    /* border: solid 1px black; */
+    height: 74vh;
+    overflow-y: hidden;
+    position: sticky;
+    scrollbar-gutter: stable;
+    width: 255px;
+}
+#categoryleft:hover{
+    overflow-y: auto;
+}
+#finddoctor{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#finddoctor h1{
+    font-size: 22px;
+    margin: auto 0px;
+}
+#finddoctor input{
+    margin: auto 0px;
+    width: 350px;
+}
+.categorydoctorsparent{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.menulistdoctors{
+    padding: 6px 12px;
+    border-radius: 12px;
+    border: solid 1px transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.doctorsicons{
+    font-size: 20px;
+    margin: auto 0px;
+}
+.menulistdoctorsactive{
+    background: linear-gradient(
+    135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+    color: white;
+    padding: 6px 12px;
+    border-radius: 12px;
+    border: solid 1px transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.menulistdoctors p{
+    color: var(--textcolor);
+    font-size: small;
+    margin: auto 0px;
+}
+.menulistdoctorsactive p{
+    color: white;
+    font-size: small;
+    margin: auto 0px;
+}
+/* CATEGORY DOCTOR CSS ENDS */
+/* ADMIN NAVBAR CSS STARTS */
+#adminnavbarparent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+}
+#welcometext h1{
+    color: var(--textcolor);
+    font-size: 20px;
+    margin: auto 0px;
+}
+#searchadmin{
+    width: 340px;
+}
+#searchadmin input{
+border-radius: 12px;
+margin: auto 0px;
+border: solid 2px transparent;
+background-color: #e9f0f7;
+}
+#searchadmin input:focus{
+    box-shadow: none;
+    border: solid 2px #328ae2;
+}
+#searchadmin input::placeholder{
+    font-size: small;
+}
+.adminnavicons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.iconsnavparent{
+    height: 40px;
+    width:  40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 1px transparent;
+    padding: 5px 10px;
+    border-radius: 50%;
+    background-color: #e9f0f7;
+}
+.iconsnav{
+    color: var(--textcolor);
+    font-size: 20px;
+    margin: auto 0px;
+}
+
+/* ADMIN NAVBAR CSS ENDS */
+/* ADMIN SIDEBAR CSS STARTS */
+#sidebaradminparent{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    /* border: solid 1px black; */
+}
+#brandimgadmin{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#brandimgadmin img{
+    margin: auto 0px;
+    height: 85px;
+}
+#adminmenulistparent{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.menuitemsadmin{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    border: solid 1px transparent;
+    margin-bottom: 0px;
+    text-decoration: none;
+    color: black;
+}
+.iconadminmenu{
+    font-size: 18px;
+    margin: auto 0px;
+}
+.menuitemsadmin h6{
+    color: var(--textcolor);
+    margin-bottom: 0px;
+    font-size: 13px;
+    margin: auto 0px;
+}
+/* ADMIN SIDEBAR CSS ENDS */
+/* DOCTOR DATAS ADD CSS STARTS */
+.doctormgntheader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#adddoctorbtn{
+    border: none;
+    padding: 6px 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: small;
+    background: linear-gradient(
+    135deg,var(--linearbg1) 0%, var(--linearbg2) 40%,var(--linearbg3) 100%
+    );
+
+    transition: 1s;
+    color: white;
+    margin: auto 0px;
+}
+
+.doctormgntheader h1{
+    color: var(--textcolor);
+    font-size: 18px;
+    margin: auto 0px;
+}
+.doctormgntheader input{
+    border: solid 2px transparent;
+    border-radius: 12px;
+    margin: auto 0px;
+    background-color: #e9f0f7;
+}
+
+.doctormgntheader input:focus{
+    box-shadow: none;
+    border: solid 2px #228bf5;
+}
+#adddoctorsmodal{
+    margin: auto 0px;
+}
+#adddocform{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.doctordataparent{
+    display: flex;
+    gap: 12px;
+}
+.doctordataparent div{
+    flex: 1;
+}
+.inputdoctoradd{
+    margin-top: 5px;
+}
+#docsumitbtn{
+    padding: 6px 12px;
+    background-color: red;
+    border: none;
+    color: white;
+    border-radius: 12px;
+    font-size: small;
+}
+/* DOCTOR DATAS ADD CSS ENDS */
+
+
+
+
+
+
+
+
+
+
+/* FOOTER CSS STARTS */
+#footercontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#footercontainer p{
+    font-size: 16px;
+    margin: auto 0px;
+}
+
+/* FOOTER CSS ENDS */
